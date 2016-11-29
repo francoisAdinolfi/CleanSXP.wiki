@@ -1,0 +1,19 @@
+# Dossiers et fichiers 
+
+- src/main/java : le backend
+- src/main/js : le frontend
+
+# Modules
+
+- app.js : defini un controller type, celui de "home", déclare tout les autres modules ainsi que le configHeader
+- contact.js : module app.contact avec state 'contact'
+- contracts.js : module app.contracts avec state [contracts, addContract]
+- messages.js : module messages avec state [messages, addMessage]
+- myItems.js : module app.myItems avec state [MyItemsView, myItemsViewOne, myItemsAdd, myItemsEdit, myItemsSub]
+- restAPI.js : module services.rest
+- search.js : module search avec state [search, searchViewItem]
+- settings.js : 
+- users.js : module app.users avec state [subscribe, login, logout, account]
+
+
+
