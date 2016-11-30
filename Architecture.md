@@ -12,7 +12,7 @@
 - myItems.js : module app.myItems avec state [MyItemsView, myItemsViewOne, myItemsAdd, myItemsEdit, myItemsSub]
 - restAPI.js : module services.rest
 - search.js : module search avec state [search, searchViewItem]
-- settings.js : 
+- settings.js : module app.settings avec state [settings, password]
 - users.js : module app.users avec state [subscribe, login, logout, account]
 
 
