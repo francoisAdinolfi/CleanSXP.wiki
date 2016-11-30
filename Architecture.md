@@ -21,4 +21,4 @@ Tout d'abord, le plus important est de bien comprendre l'architecture MVC (Model
 
 ![](https://i.stack.imgur.com/EzH37.png)
 
-
+Le reste du travail d'amélioration réside principalement dans la prise en main du framework Angular qui semble complexe à comprendre et à utilisé de prime abord
